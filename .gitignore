@@ -3,3 +3,9 @@
 Thumbs.db
 *.pyc
 __pycache__/
+
+# local planning notes
+.planning/
+CLAUDE.md
+.claude/
+tasks/*.md
